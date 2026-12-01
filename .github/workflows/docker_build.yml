@@ -26,7 +26,7 @@ jobs:
       - name: Build and push Docker image
         uses: docker/build-push-action@v5
         with:
-          context: ./
+          context: ./lab03_docker
           push: true
           # dockerfile: ./Dockerfile # Specify the path to your Dockerfiles
           tags: lightzen/webacademy:latest
